@@ -1,0 +1,52 @@
+# Core dependencies
+gradio==5.37.0
+
+
+# Language translation (deep-translator is more stable and compatible than googletrans)
+deep-translator==1.11.4
+
+# Optional (for some models/language processing)
+jieba==0.42.1
+transformers>=4.39.3
+
+# Used internally by TTS / transformers
+numpy
+scipy
+requests
+
+# To avoid pip dependency conflicts
+httpx>=0.24.1,<1.0
+whisper
+
+TTS==0.22.0
+numpy
+scipy
+unidecode
+phonemizer
+numba
+soundfile
+librosa
+deep_translator
+# Core translation & TTS
+gtts==2.5.1
+TTS==0.22.0
+torch>=2.1,<2.3
+
+
+# FastAPI for serving APIs
+fastapi==0.115.2
+uvicorn==0.29.0
+
+# Optional: Text processing & helpers
+langdetect==1.0.9
+python-multipart==0.0.18
+
+
+# For testing/debugging (optional)
+requests==2.31.0
+httpx==0.24.1  # Compatible with googletrans if used
+
+# If using speaker cloning or XTTS multilingual
+soundfile==0.12.1
+numpy==1.24.4
+moviepy
